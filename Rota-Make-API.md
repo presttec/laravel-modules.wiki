@@ -9,12 +9,14 @@ Retorna o catálogo de comandos de geração registrados.
 | Resposta de sucesso | HTTP `200` com `success: true` e o catálogo em `data` |
 
 A requisição exige acesso administrativo. O catálogo inclui os comandos
-`make:*` e `module-make:*`; os endpoints para enfileirar sua execução estão em
-[[Rota-Make-API-Comandos]], que lista uma página com a URL concreta de cada
-comando permitido.
+`make:*` e `module-make:*` suportados pela biblioteca; comandos terminados em
+`-table` não são expostos pelo catálogo nem pelas rotas da biblioteca. O índice
+[[Rota-Make-API-Comandos]] lista as 62 rotas permitidas com URLs concretas.
 
 Cada entrada em `data` contém `command` (comando Artisan), `slug` (identificador
 usado nas rotas de despacho) e `arguments` (lista de argumentos com os campos
-`name` e `required`).
+`name` e `required`). As opções Artisan não são retornadas pelo catálogo nem
+aceitas pelos endpoints HTTP; cada página de rota lista as opções CLI para
+referência e documenta os argumentos aceitos pela API.
 
 Voltar para [[Home]].

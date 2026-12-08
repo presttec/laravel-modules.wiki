@@ -1,9 +1,14 @@
 # Rotas POST de comandos da API
 
-Cada comando permitido tem sua própria URL, rota nomeada e página de referência. Os comandos disponíveis também podem ser consultados em [`GET /api/make`](Rota-Make-API).
+O catálogo expõe 62 rotas: 31 comandos `make:*` e 31 `module-make:*`.
+Comandos terminados em `-table` não são expostos por estas rotas.
+
+Cada página lista os argumentos e as opções CLI do comando. As opções variam
+conforme a versão do Laravel; confirme-as com `php artisan help <comando>`.
+Elas são documentadas para referência no terminal, mas não são aceitas nos
+pedidos HTTP: a API recebe somente `arguments`.
 
 ## Comandos `make:*`
-- `make:cache-table` — `POST /api/make/commands/make-cache-table` — [Documentação](Rota-Make-API-Make-Cache-Table)
 - `make:cast` — `POST /api/make/commands/make-cast` — [Documentação](Rota-Make-API-Make-Cast)
 - `make:channel` — `POST /api/make/commands/make-channel` — [Documentação](Rota-Make-API-Make-Channel)
 - `make:class` — `POST /api/make/commands/make-class` — [Documentação](Rota-Make-API-Make-Class)
@@ -23,20 +28,15 @@ Cada comando permitido tem sua própria URL, rota nomeada e página de referênc
 - `make:migration` — `POST /api/make/commands/make-migration` — [Documentação](Rota-Make-API-Make-Migration)
 - `make:model` — `POST /api/make/commands/make-model` — [Documentação](Rota-Make-API-Make-Model)
 - `make:notification` — `POST /api/make/commands/make-notification` — [Documentação](Rota-Make-API-Make-Notification)
-- `make:notifications-table` — `POST /api/make/commands/make-notifications-table` — [Documentação](Rota-Make-API-Make-Notifications-Table)
 - `make:observer` — `POST /api/make/commands/make-observer` — [Documentação](Rota-Make-API-Make-Observer)
 - `make:policy` — `POST /api/make/commands/make-policy` — [Documentação](Rota-Make-API-Make-Policy)
 - `make:provider` — `POST /api/make/commands/make-provider` — [Documentação](Rota-Make-API-Make-Provider)
-- `make:queue-batches-table` — `POST /api/make/commands/make-queue-batches-table` — [Documentação](Rota-Make-API-Make-Queue-Batches-Table)
-- `make:queue-failed-table` — `POST /api/make/commands/make-queue-failed-table` — [Documentação](Rota-Make-API-Make-Queue-Failed-Table)
-- `make:queue-table` — `POST /api/make/commands/make-queue-table` — [Documentação](Rota-Make-API-Make-Queue-Table)
 - `make:request` — `POST /api/make/commands/make-request` — [Documentação](Rota-Make-API-Make-Request)
 - `make:resource` — `POST /api/make/commands/make-resource` — [Documentação](Rota-Make-API-Make-Resource)
 - `make:rule` — `POST /api/make/commands/make-rule` — [Documentação](Rota-Make-API-Make-Rule)
 - `make:scope` — `POST /api/make/commands/make-scope` — [Documentação](Rota-Make-API-Make-Scope)
 - `make:seeder` — `POST /api/make/commands/make-seeder` — [Documentação](Rota-Make-API-Make-Seeder)
 - `make:service` — `POST /api/make/commands/make-service` — [Documentação](Rota-Make-API-Make-Service)
-- `make:session-table` — `POST /api/make/commands/make-session-table` — [Documentação](Rota-Make-API-Make-Session-Table)
 - `make:test` — `POST /api/make/commands/make-test` — [Documentação](Rota-Make-API-Make-Test)
 - `make:trait` — `POST /api/make/commands/make-trait` — [Documentação](Rota-Make-API-Make-Trait)
 - `make:view` — `POST /api/make/commands/make-view` — [Documentação](Rota-Make-API-Make-View)
@@ -73,5 +73,3 @@ Cada comando permitido tem sua própria URL, rota nomeada e página de referênc
 - `module-make:test` — `POST /api/make/commands/module-make-test` — [Documentação](Rota-Make-API-Module-Make-Test)
 - `module-make:trait` — `POST /api/make/commands/module-make-trait` — [Documentação](Rota-Make-API-Module-Make-Trait)
 - `module-make:view` — `POST /api/make/commands/module-make-view` — [Documentação](Rota-Make-API-Module-Make-View)
-
-Todas as rotas exigem acesso administrativo, aceitam JSON e enfileiram o comando, retornando HTTP `202 Accepted`.
