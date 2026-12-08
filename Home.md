@@ -32,16 +32,21 @@ As views de layout do pacote usam `layouts.web`, `layouts.client` e
 
 | Método | URL | Nome da rota | View/retorno |
 | --- | --- | --- | --- |
-| `GET` | `/make` | `modules.make.web.index` | `module-make::web.make.index` |
-| `GET` | `/client/make/dashboard` | `modules.make.client.dashboard.index` | `module-make::client.make.index` |
-| `GET` | `/admin/make` | `modules.make.admin.index` | `module-make::admin.make.index` |
-| `GET` | `/admin/make/settings` | `modules.make.admin.settings.index` | `module-make::admin.settings.index` |
-| `PUT` | `/admin/make/settings` | `modules.make.admin.settings.update` | Redireciona para a página de configurações |
-| `GET` | `/api/make` | `modules.make.api.index` | Catálogo JSON de comandos |
+| `GET` | `/make` | `modules.make.web.index` | [[Rota-Make-Web]] |
+| `GET` | `/client/make/dashboard` | `modules.make.client.dashboard.index` | [[Rota-Make-Client-Dashboard]] |
+| `GET` | `/admin/make` | `modules.make.admin.index` | [[Rota-Make-Admin]] |
+| `GET` | `/admin/make/dashboard` | `modules.make.admin.dashboard.index` | [[Rota-Make-Admin-Dashboard]] (retorna 501) |
+| `GET` | `/admin/make/settings` | `modules.make.admin.settings.index` | [[Rota-Make-Admin-Settings-Index]] |
+| `PUT` | `/admin/make/settings` | `modules.make.admin.settings.update` | [[Rota-Make-Admin-Settings-Update]] |
+| `GET` | `/api/make` | `modules.make.api.index` | [[Rota-Make-API]] |
 
 As rotas administrativas exigem autenticação e middleware `admin`; a rota de
 dashboard do cliente exige autenticação. Os endpoints de execução de comandos
-ficam sob `/admin/make/commands/*` e `/api/make/commands/*`.
+ficam sob `/admin/make/commands/*` e `/api/make/commands/*`; cada padrão tem
+uma página própria:
+
+- `POST /admin/make/commands/{slug}`: [[Rota-Make-Admin-Comandos]]
+- `POST /api/make/commands/{slug}`: [[Rota-Make-API-Comandos]]
 
 ## Comece por aqui
 
