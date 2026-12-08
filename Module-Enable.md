@@ -1,6 +1,6 @@
 # `module:enable`
 
-Habilita um modulo sem recriar ou remover seus arquivos.
+Habilita um módulo sem recriar ou remover seus arquivos.
 
 ## Sintaxe
 
@@ -9,13 +9,14 @@ php artisan module:enable <name>
 ```
 
 O comando grava `enabled: true` em `module.json` e atualiza `updated_at`. Se o
-estado mudar, limpa o cache de rotas do Laravel.
+estado mudar, limpa o cache de rotas do Laravel para que o próximo carregamento
+considere a ativação.
 
 ```bash
 php artisan module:enable SalesAdmin
 ```
 
-Se o modulo nao existir, o comando informa o erro e retorna um codigo diferente
+Se o módulo não existir, o comando informa o erro e retorna um código diferente
 de zero.
 
 Voltar para [[Comandos-Artisan]].

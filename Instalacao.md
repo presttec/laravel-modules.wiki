@@ -2,19 +2,23 @@
 
 ## Requisitos
 
-- PHP 5.6 a 8.5
-- Laravel 5.2 a 13.x, instalado pelo aplicativo hospedeiro
+- PHP 5.6 a 8.5, conforme as restrições Composer publicadas.
+- Laravel 5.2 a 13.x, fornecido pela aplicação hospedeira.
 
-## Composer
+Confirme as restrições da versão desejada no
+[Packagist](https://packagist.org/packages/presttec/laravel-modules).
+
+## Instalar
 
 ```bash
 composer require presttec/laravel-modules
 ```
 
-Laravel 5.5 ou superior pode descobrir automaticamente
-`Modules\ModulesServiceProvider`.
+No Laravel 5.5 ou superior, o provider `Modules\ModulesServiceProvider` pode
+ser registrado automaticamente pelo package discovery.
 
-No Laravel 5.2 a 5.4, registre o provider em `config/app.php`:
+Se o package discovery estiver desativado, registre o provider manualmente. No
+Laravel 5.2 a 10, adicione-o a `config/app.php`:
 
 ```php
 'providers' => [
@@ -22,7 +26,16 @@ No Laravel 5.2 a 5.4, registre o provider em `config/app.php`:
 ],
 ```
 
-Em projetos Laravel 11 ou superior que usam registro manual, adicione o provider
-a `bootstrap/providers.php`.
+No Laravel 11 ou superior, o registro manual fica em `bootstrap/providers.php`.
 
-Proximos passos: [[Configuracao]] e [[Comandos-Artisan]].
+Depois da instalação:
+
+```bash
+php artisan module:create Blog
+php artisan module:list
+```
+
+> `presttec/laravel-modules` declara conflito com `nwidart/laravel-modules`;
+> instale apenas uma das implementações no projeto.
+
+Próximos passos: [[Configuracao]] e [[Comandos-Artisan]].

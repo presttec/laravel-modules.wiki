@@ -1,6 +1,6 @@
 # `module:list`
 
-Lista os modulos encontrados no diretorio configurado em `config/modules.php`.
+Lista os módulos encontrados em `base_path('modules')`.
 
 ## Sintaxe
 
@@ -8,21 +8,21 @@ Lista os modulos encontrados no diretorio configurado em `config/modules.php`.
 php artisan module:list
 ```
 
-O catalogo procura `module.json` nas pastas de primeiro nivel do diretorio de
-modulos. Os resultados sao ordenados pelo nome, sem diferenciar maiusculas de
-minusculas. Modulos habilitados e desabilitados aparecem na listagem.
+O catálogo procura `module.json` nas pastas de primeiro nível do diretório de
+módulos. Os resultados são ordenados pelo nome, sem diferenciar maiúsculas de
+minúsculas. Módulos habilitados e desabilitados aparecem na listagem.
 
 A tabela exibe:
 
 | Coluna | Origem |
 | --- | --- |
 | `Name` | Nome no manifesto |
-| `Version` | Versao no manifesto |
+| `Version` | Versão no manifesto |
 | `Status` | `Enabled` ou `Disabled` |
-| `Description` | Descricao, quando definida |
+| `Description` | Descrição, quando definida |
 
 Se nenhum manifesto for encontrado, o comando informa `No modules found.`.
-Manifestos com JSON invalido ou sem os campos obrigatorios `name` e `version`
+Manifestos com JSON inválido ou sem os campos obrigatórios `name` e `version`
 impedem a leitura e precisam ser corrigidos.
 
 Voltar para [[Comandos-Artisan]].

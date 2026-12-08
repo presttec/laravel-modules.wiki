@@ -1,6 +1,6 @@
 # `module:show`
 
-Exibe os dados do manifesto de um modulo.
+Exibe os dados do manifesto de um módulo.
 
 ## Sintaxe
 
@@ -8,15 +8,15 @@ Exibe os dados do manifesto de um modulo.
 php artisan module:show <name>
 ```
 
-O nome e obrigatorio. A saida e uma tabela `Field` / `Value` com os campos do
-`module.json`. Valores escalares sao convertidos para texto; valores nao
+O nome é obrigatório. A saída é uma tabela `Field` / `Value` com os campos do
+`module.json`. Valores escalares são convertidos para texto; valores não
 escalares aparecem em branco.
 
 ```bash
 php artisan module:show SalesAdmin
 ```
 
-Se o modulo nao existir, o comando exibe uma mensagem de erro e retorna um
-codigo diferente de zero. Um manifesto invalido tambem impede a consulta.
+Se o módulo não existir, o comando exibe uma mensagem de erro e retorna um
+código diferente de zero. Um manifesto inválido também impede a consulta.
 
 Voltar para [[Comandos-Artisan]].

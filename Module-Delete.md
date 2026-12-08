@@ -1,6 +1,9 @@
 # `module:delete`
 
-Exclui permanentemente o diretorio de um modulo e todos os arquivos dentro dele.
+Exclui permanentemente o diretório de um módulo e todos os arquivos dentro dele.
+
+> **Atenção:** a exclusão é irreversível. Faça backup dos arquivos que precisar
+> preservar antes de executar o comando.
 
 ## Sintaxe
 
@@ -8,8 +11,8 @@ Exclui permanentemente o diretorio de um modulo e todos os arquivos dentro dele.
 php artisan module:delete <name> [--force]
 ```
 
-Sem `--force`, o comando pede confirmacao antes de excluir. Se a confirmacao for
-recusada, informa que a operacao foi cancelada e nao altera os arquivos.
+Sem `--force`, o comando pede confirmação antes de excluir. Se a confirmação
+for recusada, informa que a operação foi cancelada e não altera os arquivos.
 
 ```bash
 php artisan module:delete SalesAdmin
@@ -21,7 +24,7 @@ Use `--force` para ignorar a confirmacao:
 php artisan module:delete SalesAdmin --force
 ```
 
-Essa exclusao e permanente e o comando nao oferece restauracao. Se o modulo nao
-existir ou nao puder ser removido, e exibido um erro.
+Essa exclusão é permanente e o comando não oferece restauração. Se o módulo não
+existir ou não puder ser removido, é exibido um erro.
 
 Voltar para [[Comandos-Artisan]].
