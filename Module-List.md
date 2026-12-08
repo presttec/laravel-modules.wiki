@@ -25,4 +25,6 @@ Se nenhum manifesto for encontrado, o comando informa `No modules found.`.
 Manifestos com JSON inválido ou sem os campos obrigatórios `name` e `version`
 impedem a leitura e precisam ser corrigidos.
 
+## Navegação
+
 Voltar para [[Comandos-Artisan]].

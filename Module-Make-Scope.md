@@ -8,12 +8,16 @@ Cria um Eloquent scope em `core/Models/Scopes/`.
 php artisan module-make:scope <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:scope Blog PublishedScope
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

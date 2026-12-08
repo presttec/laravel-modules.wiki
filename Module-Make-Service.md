@@ -8,12 +8,16 @@ Cria uma classe de serviço em `core/Services/`.
 php artisan module-make:service <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:service Billing PaymentService
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

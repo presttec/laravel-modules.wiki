@@ -9,13 +9,17 @@ classe que não tenha um gerador especializado.
 php artisan module-make:class <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 O nome pode incluir subdiretórios/namespace, por exemplo `Billing/Calculator`.
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:class Billing Billing/Calculator
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

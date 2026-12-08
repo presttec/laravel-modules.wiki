@@ -19,4 +19,6 @@ php artisan module:disable SalesAdmin
 Se o módulo não existir, o comando informa o erro e retorna um código diferente
 de zero.
 
+## Navegação
+
 Voltar para [[Comandos-Artisan]].

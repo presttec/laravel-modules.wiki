@@ -1,4 +1,4 @@
-# Configuracao
+# Configuração
 
 Publique o arquivo de configuração do pacote:
 
@@ -47,6 +47,8 @@ O manifesto precisa conter `name` e `version`. `enabled` é opcional e assume
     "enabled": true
 }
 ```
+
+## Próximos passos
 
 Os comandos para criar, inspecionar e gerenciar módulos estão em
 [[Comandos-Artisan]].

@@ -8,12 +8,16 @@ Cria middleware de job em `core/Jobs/Middleware/`.
 php artisan module-make:job-middleware <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:job-middleware Orders RateLimitMiddleware
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

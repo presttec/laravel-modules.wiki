@@ -9,13 +9,17 @@ Cria uma classe Mailable em `core/Mail/` e sua view complementar em
 php artisan module-make:mail <modulo> <nome> [--markdown] [--force]
 ```
 
+## Opções e comportamento
+
 `--markdown` seleciona o stub de Mailable Markdown. `--force` permite
 substituir a classe e a view geradas.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:mail Orders OrderReceipt --markdown
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

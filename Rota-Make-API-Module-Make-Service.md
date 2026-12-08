@@ -2,6 +2,8 @@
 
 Enfileira a execução do comando Artisan `module-make:service`.
 
+## Dados da rota
+
 | Propriedade | Valor |
 | --- | --- |
 | URL | `/api/make/commands/module-make-service` |
@@ -10,7 +12,7 @@ Enfileira a execução do comando Artisan `module-make:service`.
 | Método e formato | `POST` com JSON |
 | Sucesso | HTTP `202 Accepted` |
 
-## Campos e argumentos aceitos pela API
+## Requisição
 
 O corpo aceita somente o objeto `arguments`. Ele pode ser omitido quando o
 comando não exigir argumentos; cada valor enviado deve ser uma string não vazia
@@ -21,7 +23,13 @@ de até 128 caracteres, com no máximo 10 argumentos.
 | `module` | Sim | — | — |
 | `name` | Sim | — | — |
 
-## Opções Artisan disponíveis no CLI (não aceitas por esta API)
+## Resposta
+
+A execução é enfileirada e a resposta é HTTP `202 Accepted` com `success: true`,
+`message: Command queued.` e o identificador `data.job_id`. A API exige
+acesso administrativo e limita este endpoint a 10 requisições por minuto.
+
+## Opções do comando Artisan (CLI; não aceitas pela API)
 
 A rota não aceita um campo `options`. As opções abaixo pertencem ao comando
 Artisan, mas não podem ser enviadas nesta requisição; campos superiores a
@@ -31,8 +39,6 @@ Artisan, mas não podem ser enviadas nesta requisição; campos superiores a
 | --- | --- | --- | --- |
 | `--force` | — | false | — |
 
-A execução é enfileirada e a resposta é HTTP `202 Accepted` com `success: true`,
-`message: Command queued.` e o identificador `data.job_id`. A API exige
-acesso administrativo e limita este endpoint a 10 requisições por minuto.
+## Navegação
 
 Voltar para [[Rota-Make-API-Comandos]].

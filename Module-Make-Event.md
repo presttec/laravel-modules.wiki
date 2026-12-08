@@ -8,12 +8,16 @@ Cria uma classe de evento em `core/Events/`.
 php artisan module-make:event <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:event Orders OrderPlaced
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

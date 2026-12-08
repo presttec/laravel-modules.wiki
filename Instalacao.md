@@ -1,4 +1,4 @@
-# Instalacao
+# Instalação
 
 ## Requisitos
 
@@ -38,4 +38,7 @@ php artisan module:list
 > `presttec/laravel-modules` declara conflito com `nwidart/laravel-modules`;
 > instale apenas uma das implementações no projeto.
 
-Próximos passos: [[Configuracao]] e [[Comandos-Artisan]].
+## Próximos passos
+
+- [[Configuracao]]
+- [[Comandos-Artisan]]

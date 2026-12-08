@@ -31,4 +31,6 @@ php artisan module:update SalesAdmin --new-name=Sales --description="Sales tools
 Sem nenhuma opção, para um módulo inexistente ou quando o novo nome já está em
 uso, o comando exibe um erro.
 
+## Navegação
+
 Voltar para [[Comandos-Artisan]].

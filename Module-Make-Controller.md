@@ -8,7 +8,9 @@ Cria um controller em `core/Http/Controllers/`.
 php artisan module-make:controller <modulo> <nome> [opções]
 ```
 
-Opções:
+## Opções e comportamento
+
+### Opções
 
 - `--api`: usa o stub de controller para API.
 - `--invokable`: usa o stub de ação única.
@@ -19,11 +21,13 @@ Opções:
 - `--singleton`: usa o stub de controller singleton.
 - `--force`: permite substituir os arquivos gerados.
 
-Exemplos:
+## Exemplos
 
 ```bash
 php artisan module-make:controller Blog Admin/PostsController --api --model=Post
 php artisan module-make:controller Blog HealthController --invokable
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

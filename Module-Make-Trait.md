@@ -8,12 +8,16 @@ Cria uma trait PHP em `core/Traits/`.
 php artisan module-make:trait <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:trait Blog HasPublishedState
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

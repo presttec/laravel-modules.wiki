@@ -27,4 +27,6 @@ php artisan module:delete SalesAdmin --force
 Essa exclusão é permanente e o comando não oferece restauração. Se o módulo não
 existir ou não puder ser removido, é exibido um erro.
 
+## Navegação
+
 Voltar para [[Comandos-Artisan]].

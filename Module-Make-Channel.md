@@ -8,12 +8,16 @@ Cria uma classe de autorização de canal de broadcast em `core/Broadcasting/`.
 php artisan module-make:channel <modulo> <nome> [--force]
 ```
 
+## Opções e comportamento
+
 `--force` permite substituir um arquivo existente.
 
-Exemplo:
+## Exemplo
 
 ```bash
 php artisan module-make:channel Blog OrderChannel
 ```
+
+## Navegação
 
 Voltar para [[Comandos-Artisan]].

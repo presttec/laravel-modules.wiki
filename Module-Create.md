@@ -42,4 +42,6 @@ php artisan module:create sales-admin --description="Sales administration"
 Um nome inválido ou um módulo já existente gera erro; o comando não sobrescreve
 o diretório existente.
 
+## Navegação
+
 Voltar para [[Comandos-Artisan]].

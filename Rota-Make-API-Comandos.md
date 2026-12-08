@@ -73,3 +73,8 @@ pedidos HTTP: a API recebe somente `arguments`.
 - `module-make:test` — `POST /api/make/commands/module-make-test` — [Documentação](Rota-Make-API-Module-Make-Test)
 - `module-make:trait` — `POST /api/make/commands/module-make-trait` — [Documentação](Rota-Make-API-Module-Make-Trait)
 - `module-make:view` — `POST /api/make/commands/module-make-view` — [Documentação](Rota-Make-API-Module-Make-View)
+
+## Navegação
+
+- [[Rota-Make-API]]
+- [[Home]]
