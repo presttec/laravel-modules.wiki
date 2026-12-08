@@ -41,12 +41,10 @@ As views de layout do pacote usam `layouts.web`, `layouts.client` e
 | `GET` | `/api/make` | `modules.make.api.index` | [[Rota-Make-API]] |
 
 As rotas administrativas exigem autenticação e middleware `admin`; a rota de
-dashboard do cliente exige autenticação. Os endpoints de execução de comandos
-ficam sob `/admin/make/commands/*` e `/api/make/commands/*`; cada padrão tem
-uma página própria:
-
-- `POST /admin/make/commands/{slug}`: [[Rota-Make-Admin-Comandos]]
-- `POST /api/make/commands/{slug}`: [[Rota-Make-API-Comandos]]
+dashboard do cliente exige autenticação. O painel administrativo enfileira
+comandos pela rota documentada em [[Rota-Make-Admin-Comandos]]. A API tem uma
+rota e uma página específica para cada comando permitido; consulte
+[[Rota-Make-API-Comandos]].
 
 ## Comece por aqui
 

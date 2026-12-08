@@ -11,7 +11,7 @@
   * [PUT /admin/make/settings](Rota-Make-Admin-Settings-Update)
   * [GET /api/make](Rota-Make-API)
   * [POST /admin/make/commands/{slug}](Rota-Make-Admin-Comandos)
-  * [POST /api/make/commands/{slug}](Rota-Make-API-Comandos)
+  * [Despacho de comandos da API](Rota-Make-API-Comandos)
 * [module:create](Module-Create)
 * [module:list](Module-List)
 * [module:show](Module-Show)
